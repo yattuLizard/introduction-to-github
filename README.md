@@ -3,6 +3,7 @@
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey yattuLizard!
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
 
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
